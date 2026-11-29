@@ -19,5 +19,6 @@
   "elixir": "elixir.ex",
   "mysql": "mysql.sql",
   "postgresql": "postgresql.sql",
-  "pandas": "pandas.py"
+  "pandas": "pandas.py",
+  "python2": "python2.py"
 }

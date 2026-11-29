@@ -12,7 +12,7 @@ work; it does not replace the licenses of imported or adapted solutions.
 | Java adaptations of existing C++ | Same license as the identified source | `adapted_sources.java` and the Java SPDX/source header; 47 MIT, 1 CC BY-SA 4.0 |
 
 For a solution file, resolve its canonical language using `languages.json`.
-Then use an explicit per-language `adapted_sources` entry first, then
+Use a `manual_implementations` entry, when present, for the explicit license and algorithm reference of a new native implementation. Then use an explicit per-language `adapted_sources` entry first, then
 `additional_sources`, followed by
 `secondary_upstream.files`, followed by the doocs `upstream` record for an
 `imported-unverified` language. Locally authored languages that are not marked

@@ -2,7 +2,7 @@
 
 - Range: **3000–4128**
 - Problems with at least one solution: **1128 / 1129**
-- Canonical solution files: **5195**
+- Canonical solution files: **5223**
 - Algorithm problems: **1054**
 - SQL/database problems: **74**
 
@@ -15,27 +15,28 @@
 | java | 1028 |
 | go | 825 |
 | typescript | 785 |
-| rust | 178 |
+| rust | 180 |
 | mysql | 74 |
-| csharp | 60 |
+| csharp | 62 |
 | pandas | 38 |
-| javascript | 29 |
-| php | 9 |
-| c | 8 |
-| swift | 6 |
-| scala | 6 |
-| kotlin | 5 |
-| ruby | 5 |
-| dart | 5 |
-| racket | 5 |
-| erlang | 5 |
-| elixir | 5 |
+| javascript | 31 |
+| php | 11 |
+| c | 10 |
+| swift | 8 |
+| scala | 8 |
+| kotlin | 7 |
+| ruby | 7 |
+| dart | 7 |
+| racket | 7 |
+| erlang | 7 |
+| elixir | 7 |
+| python2 | 2 |
 
 ## Per-file metadata statuses
 
 - `imported-unverified`: 5065
 - `translated-unverified`: 48
-- `unverified`: 39
+- `unverified`: 67
 - `verified`: 43
 
 These are metadata statuses, not a count of authenticated Accepted submissions.
