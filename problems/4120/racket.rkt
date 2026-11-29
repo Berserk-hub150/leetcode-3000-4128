@@ -1,0 +1,10 @@
+(define/contract (count-dominant-elements nums)
+  (-> (listof exact-integer?) exact-integer?)
+  (define v (list->vector nums))
+  (define n (vector-length v))
+  (if (= n 1) 1
+      (+ (if (>= (vector-ref v 0) (vector-ref v 1)) 1 0)
+         (if (>= (vector-ref v (sub1 n)) (vector-ref v (- n 2))) 1 0)
+         (for/sum ([i (in-range 1 (sub1 n))])
+           (if (>= (* 2 (vector-ref v i))
+                   (+ (vector-ref v (sub1 i)) (vector-ref v (add1 i)))) 1 0)))))

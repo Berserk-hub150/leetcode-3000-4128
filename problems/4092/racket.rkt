@@ -1,0 +1,7 @@
+(define/contract (calculate-score a b)
+  (-> exact-integer? exact-integer? exact-integer?)
+  (define (bits n)
+    (if (zero? n) 0 (+ 1 (bits (bitwise-and n (sub1 n))))))
+  (define x (bits a))
+  (define y (bits b))
+  (if (>= x y) (* x y) (quotient y x)))

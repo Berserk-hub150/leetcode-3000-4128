@@ -16,7 +16,7 @@ solution snippets from Markdown, renaming them, normalizing surrounding whitespa
 and storing minimal problem metadata. Adaptations, when present, retain CC BY-SA 4.0
 and record the changes. Imported doocs code is not relicensed under MIT.
 
-For problems 4000 and 4001, the new native implementations identify their algorithm reference and CC BY-SA 4.0 license in `manual_implementations`. They are not byte-identical imports or judge-verified submissions.
+For new native implementations in problems 4000–4128, the new native implementations identify their algorithm reference and CC BY-SA 4.0 license in `manual_implementations`. They are not byte-identical imports or judge-verified submissions.
 
 ## kamyu104/LeetCode-Solutions — MIT
 

@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "javascript": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Difference Between Peaks and Valleys",
   "difficulty": "Easy",
@@ -19,5 +33,91 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "c": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "csharp": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "javascript": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "rust": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "kotlin": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "swift": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "ruby": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "php": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "scala": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "dart": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "racket": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "erlang": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    },
+    "elixir": {
+      "kind": "native implementation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4088.Difference Between Peaks and Valleys",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false
+    }
+  }
 }

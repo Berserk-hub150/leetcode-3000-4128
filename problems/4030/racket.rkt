@@ -1,0 +1,7 @@
+(define/contract (is-palindromic s)
+  (-> string? boolean?)
+  (define v (list->vector (map char->integer (string->list s))))
+  (define n (vector-length v))
+  (for*/and ([i (in-range n)] [b (in-range 8)])
+    (equal? (bitwise-bit-set? (vector-ref v i) b)
+            (bitwise-bit-set? (vector-ref v (- n 1 i)) (- 7 b)))))

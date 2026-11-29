@@ -31,13 +31,14 @@ jobs:
             tree-sitter==0.26.0 \
             sqlglot==30.13.0
 
-      - name: Validate full 3000-4000 archive
+      - name: Validate full 3000-4128 archive
         run: python scripts/validate.py
 
       - name: Check generated documentation and regression tests
         run: |
           python scripts/generate_index.py --check
           python scripts/report_coverage.py --check
+          python scripts/report_language_coverage.py --check
           python -m unittest discover -s tests
 
       - name: Check every solution file with its language grammar

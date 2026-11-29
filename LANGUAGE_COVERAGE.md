@@ -7,22 +7,22 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | python | 128 | 129 |
 | cpp | 128 | 129 |
 | java | 102 | 129 |
-| c | 2 | 129 |
-| csharp | 2 | 129 |
-| javascript | 2 | 129 |
+| c | 10 | 129 |
+| csharp | 10 | 129 |
+| javascript | 10 | 129 |
 | typescript | 90 | 129 |
 | go | 90 | 129 |
-| rust | 5 | 129 |
-| kotlin | 2 | 129 |
-| swift | 2 | 129 |
-| ruby | 2 | 129 |
-| php | 2 | 129 |
-| scala | 2 | 129 |
-| dart | 2 | 129 |
-| racket | 2 | 129 |
-| erlang | 2 | 129 |
-| elixir | 2 | 129 |
-| python2 | 2 | 129 |
+| rust | 13 | 129 |
+| kotlin | 10 | 129 |
+| swift | 10 | 129 |
+| ruby | 10 | 129 |
+| php | 10 | 129 |
+| scala | 10 | 129 |
+| dart | 10 | 129 |
+| racket | 10 | 129 |
+| erlang | 10 | 129 |
+| elixir | 10 | 129 |
+| python2 | 10 | 129 |
 
 | Problem | Languages | Missing |
 |---:|---:|---|
@@ -32,7 +32,7 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4003 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4004 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4005 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4006 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4006 | 19/19 | None |
 | 4007 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4008 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4009 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
@@ -56,15 +56,15 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4027 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4028 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4029 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4030 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4030 | 19/19 | None |
 | 4031 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4032 | 6/19 | c, csharp, javascript, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4033 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4034 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4034 | 19/19 | None |
 | 4035 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4036 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4037 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4038 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4038 | 19/19 | None |
 | 4039 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4040 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4041 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
@@ -87,7 +87,7 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4058 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4059 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4060 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4061 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4061 | 19/19 | None |
 | 4062 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4063 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4064 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
@@ -114,11 +114,11 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4085 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4086 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4087 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4088 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4088 | 19/19 | None |
 | 4089 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4090 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4091 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4092 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4092 | 19/19 | None |
 | 4093 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4094 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4095 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
@@ -146,7 +146,7 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4117 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4118 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4119 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4120 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4120 | 19/19 | None |
 | 4121 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4122 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4123 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |

@@ -1,0 +1,8 @@
+(define/contract (count-special-integers nums)
+  (-> (listof exact-integer?) exact-integer?)
+  (define counts (make-hash))
+  (for/fold ([prev #f]) ([x nums])
+    (unless (equal? x prev)
+      (hash-update! counts x add1 0))
+    x)
+  (for/sum ([c (in-hash-values counts)]) (if (= c 1) 1 0)))

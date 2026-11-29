@@ -1,0 +1,7 @@
+(define/contract (count-valid-prefixes s)
+  (-> string? exact-integer?)
+  (define-values (balance result)
+    (for/fold ([b 0] [ans 0]) ([c (in-string s)])
+      (define next (+ b (if (char=? c #\1) 1 -1)))
+      (values next (+ ans (if (<= (abs next) 1) 1 0)))))
+  result)
