@@ -1,0 +1,23 @@
+{
+  "number": 4070,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Rotations to Dial a Number I",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/minimum-rotations-to-dial-a-number-i",
+  "slug": "minimum-rotations-to-dial-a-number-i",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4070.Minimum Rotations to Dial a Number I",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4070.Minimum Rotations to Dial a Number I",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

@@ -1,0 +1,14 @@
+{
+  "number": 4128,
+  "title": "Weighted Range Sum Queries",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/weighted-range-sum-queries",
+  "slug": "weighted-range-sum-queries",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references."
+}

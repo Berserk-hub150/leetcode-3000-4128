@@ -1,0 +1,23 @@
+{
+  "number": 4110,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Find the Maximum Length of Valid Subsequence III",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-iii",
+  "slug": "find-the-maximum-length-of-valid-subsequence-iii",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4110.Find the Maximum Length of Valid Subsequence III",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find the Maximum Length of Valid Subsequence III",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

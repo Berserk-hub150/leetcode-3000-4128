@@ -1,0 +1,23 @@
+{
+  "number": 4114,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Count Consistent Subarrays II",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/count-consistent-subarrays-ii",
+  "slug": "count-consistent-subarrays-ii",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4114.Count Consistent Subarrays II",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4114.Count Consistent Subarrays II",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

@@ -1,0 +1,14 @@
+{
+  "number": 4118,
+  "title": "Minimum Operations to Make Mountain Array I",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i",
+  "slug": "minimum-operations-to-make-mountain-array-i",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. "
+}

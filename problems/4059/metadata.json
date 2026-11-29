@@ -1,0 +1,23 @@
+{
+  "number": 4059,
+  "title": "Lexicographically Largest Power Array",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/lexicographically-largest-power-array",
+  "slug": "lexicographically-largest-power-array",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/lexicographically-largest-power-array.cpp",
+      "python": "Python/lexicographically-largest-power-array.py"
+    }
+  },
+  "status": "unverified"
+}

@@ -18,11 +18,11 @@ class ArchiveTests(unittest.TestCase):
     def test_complete_inventory(self):
         _, problems = inventory()
         stats = statistics(problems)
-        self.assertEqual(stats["covered"], 1001)
-        self.assertEqual(stats["algorithms"], 927)
+        self.assertEqual(stats["covered"], 1128)
+        self.assertEqual(stats["algorithms"], 1054)
         self.assertEqual(stats["database"], 74)
-        self.assertEqual(stats["languages"]["cpp"], 927)
-        self.assertEqual(stats["languages"]["java"], 927)
+        self.assertEqual(stats["languages"]["cpp"], 1054)
+        self.assertEqual(stats["languages"]["java"], 1028)
 
     def test_imported_unverified_counts_and_links(self):
         with tempfile.TemporaryDirectory() as tmp:

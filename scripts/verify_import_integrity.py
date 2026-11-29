@@ -90,7 +90,14 @@ def main() -> None:
         clone_doocs(doocs)
         clone_locked("kamyu", kamyu)
 
-        for number in range(3000, 4001):
+        doocs_ext = tmp_path / "doocs_extension"
+        kamyu_ext = tmp_path / "kamyu_extension"
+        clone_locked("doocs_extension", doocs_ext, ["solution/4000-4099", "solution/4100-4199"])
+        clone_locked("kamyu_extension", kamyu_ext)
+
+        for number in range(3000, 4129):
+            if number == 4124 and not (PROBLEMS / str(number) / "metadata.json").exists():
+                continue
             problem = PROBLEMS / str(number)
             metadata_path = problem / "metadata.json"
             if not metadata_path.exists():
@@ -104,7 +111,7 @@ def main() -> None:
             doocs_snippets: dict[str, str] | None = None
             primary = data.get("upstream") or {}
             if primary.get("repository") == "doocs/leetcode" and primary.get("path"):
-                readme = doocs / primary["path"] / "README_EN.md"
+                readme = (doocs_ext if primary.get("source") == "doocs_extension" else doocs) / primary["path"] / "README_EN.md"
                 if readme.exists():
                     doocs_snippets = parse_doocs(readme)
 
@@ -128,7 +135,7 @@ def main() -> None:
                 # Prefer the explicitly recorded secondary source for this language.
                 kamyu_relative = secondary_files.get(language)
                 if kamyu_relative:
-                    source = kamyu / kamyu_relative
+                    source = (kamyu_ext if secondary.get("source") == "kamyu_extension" else kamyu) / kamyu_relative
                     if not source.exists():
                         failures.append(f"{number}/{language}: recorded Kamyu source missing: {kamyu_relative}")
                         continue

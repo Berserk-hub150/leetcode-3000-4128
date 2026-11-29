@@ -1,0 +1,23 @@
+{
+  "number": 4072,
+  "title": "Maximum Alternating Subarray Sum With One Deletion",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/maximum-alternating-subarray-sum-with-one-deletion",
+  "slug": "maximum-alternating-subarray-sum-with-one-deletion",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/maximum-alternating-subarray-sum-with-one-deletion.cpp",
+      "python": "Python/maximum-alternating-subarray-sum-with-one-deletion.py"
+    }
+  },
+  "status": "unverified"
+}

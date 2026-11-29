@@ -1,0 +1,23 @@
+{
+  "number": 4053,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Operations to Make Every Element Palindromic",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-operations-to-make-every-element-palindromic",
+  "slug": "minimum-operations-to-make-every-element-palindromic",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4053.Minimum Operations to Make Every Element Palindromic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4053.Minimum Operations to Make Every Element Palindromic",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

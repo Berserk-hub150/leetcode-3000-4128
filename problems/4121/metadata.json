@@ -1,0 +1,23 @@
+{
+  "number": 4121,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Cost to Make All Array Elements Equal",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal",
+  "slug": "minimum-cost-to-make-all-array-elements-equal",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4121.Minimum Cost to Make All Array Elements Equal",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4121.Minimum Cost to Make All Array Elements Equal",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

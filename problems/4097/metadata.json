@@ -1,0 +1,23 @@
+{
+  "number": 4097,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Value of Merged Integers",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/minimum-value-of-merged-integers",
+  "slug": "minimum-value-of-merged-integers",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4097.Minimum Value of Merged Integers",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4097.Minimum Value of Merged Integers",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

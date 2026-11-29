@@ -1,0 +1,23 @@
+{
+  "number": 4108,
+  "title": "Minimum Cost to Make Red Nodes Connected",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-cost-to-make-red-nodes-connected",
+  "slug": "minimum-cost-to-make-red-nodes-connected",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/minimum-cost-to-make-red-nodes-connected.cpp",
+      "python": "Python/minimum-cost-to-make-red-nodes-connected.py"
+    }
+  },
+  "status": "unverified"
+}

@@ -1,0 +1,14 @@
+{
+  "number": 4125,
+  "title": "Find the Mirror Exception",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/find-the-mirror-exception",
+  "slug": "find-the-mirror-exception",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references."
+}

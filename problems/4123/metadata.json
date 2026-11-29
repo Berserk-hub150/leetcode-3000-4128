@@ -1,0 +1,14 @@
+{
+  "number": 4123,
+  "title": "Minimum Cost to Delete Array",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/minimum-cost-to-delete-array",
+  "slug": "minimum-cost-to-delete-array",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. "
+}

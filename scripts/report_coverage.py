@@ -11,13 +11,13 @@ from archive import ROOT, inventory, statistics
 def render(root: Path = ROOT) -> str:
     _, problems = inventory(root)
     stats = statistics(problems)
-    missing = sorted(set(range(3000, 4001)) - {
+    missing = sorted(set(range(3000, 4129)) - {
         p["metadata"]["number"] for p in problems if p["files"]
     })
     lines = [
         "# Coverage report", "",
-        "- Range: **3000–4000**",
-        f"- Problems with at least one solution: **{stats['covered']} / 1001**",
+        "- Range: **3000–4128**",
+        f"- Problems with at least one solution: **{stats['covered']} / 1129**",
         f"- Canonical solution files: **{stats['files']}**",
         f"- Algorithm problems: **{stats['algorithms']}**",
         f"- SQL/database problems: **{stats['database']}**", "",

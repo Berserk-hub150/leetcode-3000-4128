@@ -1,0 +1,34 @@
+{
+  "number": 4017,
+  "title": "Peaks in Array II",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/peaks-in-array-ii",
+  "slug": "peaks-in-array-ii",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified",
+    "java": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/peaks-in-array-ii.cpp",
+      "python": "Python/peaks-in-array-ii.py"
+    }
+  },
+  "status": "unverified",
+  "additional_sources": {
+    "java": {
+      "source": "leetcode_java_extension",
+      "repository": "LeetCode-in-Java/LeetCode-in-Java",
+      "commit": "db5bf7844cc8b897035da8f7892deb88fe618bf5",
+      "license": "MIT",
+      "path": "src/main/java/g4001_4100/s4017_peaks_in_array_ii/Solution.java",
+      "transform": "remove-java-package-public-v1"
+    }
+  }
+}

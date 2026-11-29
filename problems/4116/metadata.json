@@ -1,0 +1,23 @@
+{
+  "number": 4116,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Assign Umbrella on Rainy Days",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/assign-umbrella-on-rainy-days",
+  "slug": "assign-umbrella-on-rainy-days",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4116.Assign Umbrella on Rainy Days",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4116.Assign Umbrella on Rainy Days",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

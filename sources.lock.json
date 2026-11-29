@@ -22,5 +22,23 @@
     "url": "https://github.com/walkccc/LeetCode",
     "commit": "9b85aa15e086d0b5dc1ead7184bca547942e6ff6",
     "license": "MIT"
+  },
+  "doocs_extension": {
+    "repository": "doocs/leetcode",
+    "url": "https://github.com/doocs/leetcode",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+    "license": "CC-BY-SA-4.0"
+  },
+  "kamyu_extension": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "license": "MIT"
+  },
+  "leetcode_java_extension": {
+    "repository": "LeetCode-in-Java/LeetCode-in-Java",
+    "url": "https://github.com/LeetCode-in-Java/LeetCode-in-Java",
+    "commit": "db5bf7844cc8b897035da8f7892deb88fe618bf5",
+    "license": "MIT"
   }
 }

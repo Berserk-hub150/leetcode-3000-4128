@@ -1,0 +1,23 @@
+{
+  "number": 4007,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Widest Possible Fence",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/widest-possible-fence",
+  "slug": "widest-possible-fence",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4007.Widest Possible Fence",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4007.Widest Possible Fence",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

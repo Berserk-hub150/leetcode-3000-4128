@@ -1,0 +1,23 @@
+{
+  "number": 4117,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Range After Sum Operations",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-range-after-sum-operations",
+  "slug": "minimum-range-after-sum-operations",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4117.Minimum Range After Sum Operations",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum Range After Sum Operations",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

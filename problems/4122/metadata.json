@@ -1,0 +1,14 @@
+{
+  "number": 4122,
+  "title": "Earliest Signal Activation Times",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/earliest-signal-activation-times",
+  "slug": "earliest-signal-activation-times",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. "
+}

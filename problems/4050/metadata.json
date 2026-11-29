@@ -1,0 +1,23 @@
+{
+  "number": 4050,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Days to Score Exactly N Points",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-days-to-score-exactly-n-points",
+  "slug": "minimum-days-to-score-exactly-n-points",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4050.Minimum Days to Score Exactly N Points",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4050.Minimum Days to Score Exactly N Points",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

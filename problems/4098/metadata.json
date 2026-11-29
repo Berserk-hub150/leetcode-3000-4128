@@ -1,0 +1,23 @@
+{
+  "number": 4098,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimize the Maximum Value of GCD-Connected Array",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array",
+  "slug": "minimize-the-maximum-value-of-gcd-connected-array",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4098.Minimize the Maximum Value of GCD-Connected Array",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4098.Minimize the Maximum Value of GCD-Connected Array",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

@@ -1,9 +1,8 @@
-# LeetCode 3000–4000
+# LeetCode 3000–4128
 
-A multi-language archive covering all **1,001 problem IDs**, with **4,659 canonical
-solution files**. Every one of the **927 algorithm problems has both C++ and Java**.
-The other **74 problems are SQL/database tasks**, which do not support native
-C++/Java submissions on LeetCode; they retain their SQL/Pandas implementations.
+A multi-language archive targeting **1,129 problem IDs**, with **1,128 covered** and **5,195 canonical solution files**. All 1,054 covered algorithm problems have C++ implementations; 1028 also have Java. The 74 SQL/database tasks retain their SQL/Pandas implementations.
+
+The 4001–4128 extension adds 127 problems and 536 solution files. Problem **4124** is still pending; 26 new Java variants remain to be added. No placeholder solutions are counted.
 
 [Browse all solutions](INDEX.md) · [Exact coverage](COVERAGE.md) ·
 [Verification evidence](VERIFICATION.md) · [Contributing](CONTRIBUTING.md)
@@ -15,7 +14,7 @@ LeetCode link and real implementations. [languages.json](languages.json) defines
 the canonical filenames: `cpp.cpp`, `java.java`, `python.py`, `csharp.cs`, and so on.
 Full LeetCode problem statements are not mirrored.
 
-The pre-release additions comprise 134 attributed Java imports and 48 Java
+Before the 4001–4128 extension, the pre-release additions comprise 134 attributed Java imports and 48 Java
 adaptations. The existing C++ collection already covered all 927 algorithm tasks;
 two C++ files also received documented correctness/undefined-behavior fixes.
 
@@ -24,9 +23,9 @@ two C++ files also received documented correctness/undefined-behavior fixes.
 Source identity, grammar parsing, compilation, behavioral tests and LeetCode
 judge acceptance are distinct checks. **This archive does not claim that every
 file has an authenticated Accepted submission.** See [VERIFICATION.md](VERIFICATION.md)
-for the scope and limitations of each check.
+for the scope and limitations of each check. The previous verification results cover 3000–4000; the new files are not yet judge-verified.
 
-Automatic validation is read-only and checks complete coverage, canonical names,
+Automatic validation is read-only and checks the documented coverage, canonical names,
 generated-document freshness, source integrity and regression tests. Every source
 repository is pinned to a full commit SHA in [sources.lock.json](sources.lock.json).
 Workflows that modify the archive can run only by manual dispatch on `main`.

@@ -1,0 +1,23 @@
+{
+  "number": 4101,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Find All Numbers Disappeared in an Array III",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-iii",
+  "slug": "find-all-numbers-disappeared-in-an-array-iii",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4101.Find All Numbers Disappeared in an Array III",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find All Numbers Disappeared in an Array III",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

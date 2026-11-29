@@ -1,0 +1,23 @@
+{
+  "number": 4089,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Count Subarrays With Loose Bounds",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/count-subarrays-with-loose-bounds",
+  "slug": "count-subarrays-with-loose-bounds",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4089.Count Subarrays With Loose Bounds",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4089.Count Subarrays With Loose Bounds",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

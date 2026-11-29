@@ -1,0 +1,14 @@
+{
+  "number": 4126,
+  "title": "Count Valid K-Distance Strings",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/count-valid-k-distance-strings",
+  "slug": "count-valid-k-distance-strings",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references."
+}

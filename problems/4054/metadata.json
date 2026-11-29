@@ -1,0 +1,23 @@
+{
+  "number": 4054,
+  "title": "Count Shadow Pairs I",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/count-shadow-pairs-i",
+  "slug": "count-shadow-pairs-i",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/count-shadow-pairs-i.cpp",
+      "python": "Python/count-shadow-pairs-i.py"
+    }
+  },
+  "status": "unverified"
+}

@@ -1,0 +1,23 @@
+{
+  "number": 4100,
+  "title": "Minimum Cost Path With Even XOR Parity",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/minimum-cost-path-with-even-xor-parity",
+  "slug": "minimum-cost-path-with-even-xor-parity",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/minimum-cost-path-with-even-xor-parity.cpp",
+      "python": "Python/minimum-cost-path-with-even-xor-parity.py"
+    }
+  },
+  "status": "unverified"
+}

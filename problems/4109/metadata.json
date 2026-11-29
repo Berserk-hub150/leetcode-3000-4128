@@ -1,0 +1,23 @@
+{
+  "number": 4109,
+  "title": "Count Valid Suffix Sorts II",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/count-valid-suffix-sorts-ii",
+  "slug": "count-valid-suffix-sorts-ii",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/count-valid-suffix-sorts-ii.cpp",
+      "python": "Python/count-valid-suffix-sorts-ii.py"
+    }
+  },
+  "status": "unverified"
+}

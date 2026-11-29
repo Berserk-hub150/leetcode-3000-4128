@@ -1,0 +1,23 @@
+{
+  "number": 4040,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Minimum Operations to Form Subset Sum I",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-operations-to-form-subset-sum-i",
+  "slug": "minimum-operations-to-form-subset-sum-i",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4040.Minimum Operations to Form Subset Sum I",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4040.Minimum Operations to Form Subset Sum I",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

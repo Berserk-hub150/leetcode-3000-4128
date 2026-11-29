@@ -1,0 +1,14 @@
+{
+  "number": 4119,
+  "title": "Minimum Set Bits in a Valid Integer",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer",
+  "slug": "minimum-set-bits-in-a-valid-integer",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Method name not independently confirmed."
+}

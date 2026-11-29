@@ -1,0 +1,23 @@
+{
+  "number": 4103,
+  "title": "Remove Elements by Type and Color",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/remove-elements-by-type-and-color",
+  "slug": "remove-elements-by-type-and-color",
+  "languages": {
+    "cpp": "imported-unverified",
+    "python": "imported-unverified"
+  },
+  "secondary_upstream": {
+    "repository": "kamyu104/LeetCode-Solutions",
+    "license": "MIT",
+    "url": "https://github.com/kamyu104/LeetCode-Solutions/tree/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "source": "kamyu_extension",
+    "commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+    "files": {
+      "cpp": "C++/remove-elements-by-type-and-color.cpp",
+      "python": "Python/remove-elements-by-type-and-color.py"
+    }
+  },
+  "status": "unverified"
+}

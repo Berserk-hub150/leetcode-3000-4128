@@ -1,0 +1,23 @@
+{
+  "number": 4113,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Game of Divisible Sums",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/game-of-divisible-sums",
+  "slug": "game-of-divisible-sums",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4100-4199/4113.Game of Divisible Sums",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4113.Game of Divisible Sums",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}

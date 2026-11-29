@@ -1,0 +1,14 @@
+{
+  "number": 4127,
+  "title": "Maximum Billboard Revenue",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/maximum-billboard-revenue",
+  "slug": "maximum-billboard-revenue",
+  "languages": {
+    "python": "unverified",
+    "cpp": "unverified",
+    "java": "unverified"
+  },
+  "status": "unverified",
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references."
+}

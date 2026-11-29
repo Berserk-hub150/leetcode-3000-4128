@@ -13,7 +13,7 @@ def render(root: Path = ROOT) -> str:
     stats = statistics(problems)
     lines = [
         "# Solution Index", "",
-        f"**Problems with implementations:** {stats['covered']} / 1001", "",
+        f"**Problems with implementations:** {stats['covered']} / 1129", "",
         f"**Canonical solution files:** {stats['files']}", "",
         f"**Algorithm problems:** {stats['algorithms']} · **Database problems:** {stats['database']}",
         "",

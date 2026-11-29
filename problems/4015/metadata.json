@@ -1,0 +1,23 @@
+{
+  "number": 4015,
+  "languages": {
+    "python": "imported-unverified",
+    "java": "imported-unverified",
+    "cpp": "imported-unverified",
+    "go": "imported-unverified",
+    "typescript": "imported-unverified"
+  },
+  "title": "Weighted Sum of a Tree",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/weighted-sum-of-a-tree",
+  "slug": "weighted-sum-of-a-tree",
+  "upstream": {
+    "repository": "doocs/leetcode",
+    "path": "solution/4000-4099/4015.Weighted Sum of a Tree",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/doocs/leetcode/tree/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4015.Weighted Sum of a Tree",
+    "source": "doocs_extension",
+    "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
+  },
+  "status": "unverified"
+}
