@@ -1,0 +1,43 @@
+(define/contract (count-valid-strings n k)
+    (-> exact-integer? exact-integer? exact-integer?)
+    (define modulus 0)
+    (define first 0)
+    (define ans 0)
+    (define side 0)
+    (define a 0)
+    (define exp 0)
+    (let/ec ret
+        (set! modulus 1000000007)
+        (set! first (min n k))
+        (set! ans 1)
+        (set! side 0)
+        (let/ec break1
+            (let loop1 ()
+                (when (< side 2)
+                    (set! a 26)
+                    (set! exp first)
+                    (if (= side 1)
+                        (begin
+                            (set! a 25)
+                            (set! exp (- n first))
+                        )
+                        (begin
+                            (void)
+                        ))
+                    (let/ec break2
+                        (let loop2 ()
+                            (when (> exp 0)
+                                (if (= (remainder exp 2) 1)
+                                    (begin
+                                        (set! ans (modulo (* ans a) modulus))
+                                    )
+                                    (begin
+                                        (void)
+                                    ))
+                                (set! a (modulo (* a a) modulus))
+                                (set! exp (quotient exp 2))
+                                (loop2))))
+                    (set! side (+ side 1))
+                    (loop1))))
+        (ret ans)
+    ))

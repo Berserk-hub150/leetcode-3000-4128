@@ -6,7 +6,24 @@
   "slug": "count-valid-suffix-sorts-ii",
   "languages": {
     "cpp": "imported-unverified",
-    "python": "imported-unverified"
+    "python": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "java": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "secondary_upstream": {
     "repository": "kamyu104/LeetCode-Solutions",
@@ -19,5 +36,160 @@
       "python": "Python/count-valid-suffix-sorts-ii.py"
     }
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "9e2b03e5758a60ad55fa0ae64528805a472af29cfa9979665a6de799d555c5b2"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "154ed61d2c3275f2578e402a798003a7a82e531a132698254ee1ab5b7f9e1190"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "6fb214cd65c0445d739d334b89b94da66827aada6fa2f57e62b0c981081b8e84"
+    },
+    "java": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "37938ab0c335213320daae7a02efd13bd0d4e9e4cc614bdfd087280baae4e38f"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "75b55add4cc3b7c1b51096137d8f6ffc05180ba7472e3d13f5ce9ecf52a7b9e3"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "4a9cf1d42c2c330fdd00534d5168b0daced23c4c0d9dd96d7fc92111de6fca60"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "bdcab8df9f5e1bcb07c6826c8f2017738e91f918ae0cd890e174eba8a66e63fc"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "fdb9983327a2dd22d64300a3106748f05bd0b9758e905604d68e5eace88545d0"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "a6fc40d0e6cc829e8e8e72c90cd3a84ce58119fe678a45ee0f138712e3d0fbbc"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3004c6cc083002be3df2863e16153746930e4acd96a84596aacea9711af1f11c"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "18cc6f0fe9b511bc45ec4c150ee0836bd2870992a7adaa344b2905b5e0bbc0b4"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "a29148d8be6a3887a2272eb07d822fe44e8316e97f28d1f08a287b1732a0afa1"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "51e4a02945b79da8000f153a346796eafbf70fd1b5a8bc2b9891024c6a740949"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f5fdd1c7da8e86108da6a540665fd6eae39560aa84ceddd6b62a266b5db6a949"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8825c814e681bf7fa759b56a3f20f0092d069fcf3072a4713d154c9be3df585d"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "79d6b1d605a169bcc9d81c906c7227dd77a01e577b8b33fdaedbc25f6cdbabf5"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-suffix-sorts-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "850051d9d5e41602627ef1a316f6193f7a2851f5c0e5e4677997456fc6677e2a"
+    }
+  }
 }

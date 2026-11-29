@@ -4,25 +4,25 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 
 | Language | Implemented | Target |
 |---|---:|---:|
-| python | 128 | 129 |
-| cpp | 128 | 129 |
-| java | 102 | 129 |
-| c | 10 | 129 |
-| csharp | 10 | 129 |
-| javascript | 10 | 129 |
-| typescript | 90 | 129 |
-| go | 90 | 129 |
-| rust | 13 | 129 |
-| kotlin | 10 | 129 |
-| swift | 10 | 129 |
-| ruby | 10 | 129 |
-| php | 10 | 129 |
-| scala | 10 | 129 |
-| dart | 10 | 129 |
-| racket | 10 | 129 |
-| erlang | 10 | 129 |
-| elixir | 10 | 129 |
-| python2 | 10 | 129 |
+| python | 129 | 129 |
+| cpp | 129 | 129 |
+| java | 110 | 129 |
+| c | 39 | 129 |
+| csharp | 39 | 129 |
+| javascript | 39 | 129 |
+| typescript | 106 | 129 |
+| go | 106 | 129 |
+| rust | 42 | 129 |
+| kotlin | 39 | 129 |
+| swift | 39 | 129 |
+| ruby | 39 | 129 |
+| php | 39 | 129 |
+| scala | 39 | 129 |
+| dart | 39 | 129 |
+| racket | 39 | 129 |
+| erlang | 39 | 129 |
+| elixir | 39 | 129 |
+| python2 | 39 | 129 |
 
 | Problem | Languages | Missing |
 |---:|---:|---|
@@ -125,33 +125,33 @@ Target: all 19 LeetCode editor languages. `python` denotes Python 3; `python2` d
 | 4096 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4097 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
 | 4098 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4099 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4100 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4101 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4102 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4103 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4104 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4105 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4106 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4107 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4108 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4109 | 2/19 | java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4110 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4111 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4112 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4113 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4114 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4115 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4116 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4117 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4118 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4119 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4099 | 19/19 | None |
+| 4100 | 19/19 | None |
+| 4101 | 19/19 | None |
+| 4102 | 19/19 | None |
+| 4103 | 19/19 | None |
+| 4104 | 19/19 | None |
+| 4105 | 19/19 | None |
+| 4106 | 19/19 | None |
+| 4107 | 19/19 | None |
+| 4108 | 19/19 | None |
+| 4109 | 19/19 | None |
+| 4110 | 19/19 | None |
+| 4111 | 19/19 | None |
+| 4112 | 19/19 | None |
+| 4113 | 19/19 | None |
+| 4114 | 19/19 | None |
+| 4115 | 19/19 | None |
+| 4116 | 19/19 | None |
+| 4117 | 19/19 | None |
+| 4118 | 19/19 | None |
+| 4119 | 19/19 | None |
 | 4120 | 19/19 | None |
-| 4121 | 5/19 | c, csharp, javascript, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4122 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4123 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4124 | 0/19 | python, cpp, java, c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4125 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4126 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4127 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
-| 4128 | 3/19 | c, csharp, javascript, typescript, go, rust, kotlin, swift, ruby, php, scala, dart, racket, erlang, elixir, python2 |
+| 4121 | 19/19 | None |
+| 4122 | 19/19 | None |
+| 4123 | 19/19 | None |
+| 4124 | 19/19 | None |
+| 4125 | 19/19 | None |
+| 4126 | 19/19 | None |
+| 4127 | 19/19 | None |
+| 4128 | 19/19 | None |

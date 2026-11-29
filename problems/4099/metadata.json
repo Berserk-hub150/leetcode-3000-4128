@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Minimum Operations to Sort With Locked Indices",
   "difficulty": "Medium",
@@ -19,5 +33,133 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "9c19009028ce277742efec63260ee693b5966dccdb64cda123daa3ded9fbf6ed"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "740f6f8df47ffedb48a90f939f6a992c4ddb664a27ec2b9b8b67a2e8afda2601"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "15414de3af8e29127384d506baddcda828efd3aa3fda2e851e15dac3e243b279"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "22a696beb9be6498bef52b1594c04d80854c6fa93fc4895fe3a07e9692372849"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "845509d23371278524596274bb5d1e652f95e6d258e07e4b95daafc2aca171ec"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "e616f751ab413d6fa3116a87be68e2578127e19d435c330104d24f72ae0b484a"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "63a4855b9cbe511133c0632117a12daddbcd54eef0879b1912244373d2981a1d"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "3ecd5a9175c857d0a577778157e207cd16969c3533578e0e42472d2b7fb69c05"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "fe57e1418842e9d2ea39c9c0cb67aac7b214d82ef94fd9b4a1b70a59a6029915"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "04d4fe1a284d87e6ca9926847fabae5cf36a47e2378df44c271f0f2bfec80fbf"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "60c31debb3ee0818ca7bb3313299d1c731fdb252afd3b0c1969796f05e74af1a"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "2d42b313a1ab7b9798f2899801eb674951613a03b032c4a7b152740bc31d58e3"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "d386373a0dc9779e52eac23fb1c99ee288c3a256491d77b2845c806035f77954"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4000-4099/4099.Minimum%20Operations%20to%20Sort%20With%20Locked%20Indices/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "3c5dcab03b3ac4f1a0de23123b4c95c53c9acfa8015adebb1dd1766c0cee07e8"
+    }
+  }
 }

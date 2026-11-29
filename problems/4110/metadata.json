@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Find the Maximum Length of Valid Subsequence III",
   "difficulty": "Medium",
@@ -19,5 +33,133 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "a128fd6f0f0796068de7731e10b5d4cecc4c3ab822aa43eef5e8017ffc8f22d7"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "4937b7534215833b3706b4895ccd44cac54cb7071bfa2ebdf7ea10e9d6d8ad1f"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "caa6ca8a887591bbb749028a7fba8903e7ff9232b9fc599699e9e15e4e81b8f7"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "4b76fa1b998a0eab360a79235b112fea1442c7f91eedba243c72db9513c923b3"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "377267ba1e8a2d46db1ba9f9b0dbfb1fd9dbaeb67b779652677c2085acf5218a"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "7f0a3db859ee061041da3b2ab5ef5440d1d8f7bd2e05c8bab2b102c34be9eacf"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "df8effad29f6f867317b2bdfb74b6aaa5b93fae4a5c5430f68a9afc9b2c2066a"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "391a610b7b0057b045648acc5c5cb669a5d62f86483c682bb9f48fc28edc0ae9"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "c3de7164d12cf5212418f3f71af673a553fca7034b6e7b9f5027e5c1bf896a7c"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "734f8e1945d4391a5618a197175396285909e5088abb98c1715a60654d2b18d5"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "ebac40df3b988a1fe7f99e740ad085de5c7dba608f2a5ae284afcaa83900e56f"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "0164210ee864e4a33c2e6e943bcebe3728674f7e31e7810c2aeb0c23f0418ef3"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "4889e82f9ee583ee668ba69ddcc13a0c820cdc23e373db1bef68823fb0177691"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4110.Find%20the%20Maximum%20Length%20of%20Valid%20Subsequence%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "100363a5db183560152fb21aa1db1fc25d41306f66ae6e5a3c7146a5f853c510"
+    }
+  }
 }

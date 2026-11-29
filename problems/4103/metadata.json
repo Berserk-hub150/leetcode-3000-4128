@@ -6,7 +6,24 @@
   "slug": "remove-elements-by-type-and-color",
   "languages": {
     "cpp": "imported-unverified",
-    "python": "imported-unverified"
+    "python": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "java": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "secondary_upstream": {
     "repository": "kamyu104/LeetCode-Solutions",
@@ -19,5 +36,160 @@
       "python": "Python/remove-elements-by-type-and-color.py"
     }
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3276af987f840d271936e7a8b4dbf28b28e559d88f31aa3571d40de3c68e1570"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ea6d53405e6b0676777c21fdbff63e2f76d314d776ededbab4a3150d1a367ad3"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3a9b1c167f41ac223a907d472da77825ff804d305e5ae069949547743ed7c2dd"
+    },
+    "java": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "c0f00db0ae4ba09ee2bc91e90ae0876029897ae2c7dd2b622fd7805f2179ae2f"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "feeebd211c923783a25751b5b20a55451bb266b9f15cff5483df190afe3db07e"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "eb9eecd114892cf277c92b3da5afef8a018e79e9d4e380bfb75342004032bdc5"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "030daa7d2940400afa9f257bdecf472e0a50ba5c0007f45fa3c7ad6e3ed41a4b"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8dd099c4e32233b1038690bd4a7200e3ebc765deea64d28e51fdee7fd9b7b0ba"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "30de4cdf1ec0307ea6a24bf1ec25ff05b9c56c3579144a85c7605380860da2e3"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8a5d452b9afef464d8d09a68fb94f49256793e183155e4cbff0b73fca83dbf38"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "9f0a0be0810c950da634645777918765eb520c92032073861b4eb7f7c3c8a95c"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f54218996a5ee38c9d735779acaf548309532c7426c108ca5dc07d3089d95ec5"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "bfc0db3179cf47d871d6baf502f465b147ad36e44b35a6113e95059db103f24e"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "381598981df2c28a3db2b9ce8f8cb4e0c80d080c650cf0de384bc771a9f69600"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "1d6747d4a3f1d446adfbbfe13c2f5587a43c3e6f67f1831ca5124b0e6be92427"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "89aafdea6ed233bbed40b04beb9c4714d90c05bfec9505c533d390c3b360c5a3"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/remove-elements-by-type-and-color.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "28ad677858690d493b2285e8338ec30c206f7a6bc9dfc92fc04f3d190ca9f9af"
+    }
+  }
 }

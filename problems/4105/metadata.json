@@ -6,7 +6,24 @@
   "slug": "repeated-string-match-ii",
   "languages": {
     "cpp": "imported-unverified",
-    "python": "imported-unverified"
+    "python": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "java": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "secondary_upstream": {
     "repository": "kamyu104/LeetCode-Solutions",
@@ -19,5 +36,160 @@
       "python": "Python/repeated-string-match-ii.py"
     }
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "dcdd4b0199bc9846abb93d4e5eac8b17dc5252f007a209bd387b2074145492ce"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "fdc5c46f33381f060c86233a0b9c31d7e0fad680cace9414031a894a84fc94b1"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "bdae7a37be5bf77e778c3f842e8ebc02258901b60f628cce2881be23dda353c4"
+    },
+    "java": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "1b01d7258b33855de410e8a823a277eb18d466b5d4c264c3e469adb426ec27ea"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "7d8d8cd57267cd5b469fe2790236b1bdd1c0992f3ff6d10fc939513ef5e6a754"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8ed3c1c4fd787c51c652591bdcab5d64f8be34d8267fdf3eb2e125c325f288f7"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3f8131a974f1dc25661b6d4116e38b39f15274b5a70e5ab3397d59c24da9872b"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "c92d9626f9710426a8b562ca7c105d869ed3ac631fe2aaef30bc62131235f284"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "0dc198dc2f29222253d71ce325a1ac1db012e6d50e0013aacb1ff5a500f7958c"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "dbdebc96b1af79fb737256de01480a054d12b31ce10ec56a2d6be822a904cb2e"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "dd59799945ea2910630adff5f2c5adc1db5186b7c0fc24ae492413fd50550e19"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "09a0410ad08f18b5577c526c7ad8576f5421838587c1da7b434a05b47a195b62"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "25aad5c55dde0e43a2d5dadcbe9ce66e030777ce3b476fc4deea8f80d5664b9c"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "6cc2d4933f73803912c4fbd510359e39032ee2a8454f5f42efdb8e3e047902ae"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "9e2077ecbc06861f6b9a2cfd7cdef3f525fe6fe382fd69ee192782ca58f65657"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "101a49ae50dce95ed8c9459bac47a93c017cf620671c9941dacf98704969af7e"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/repeated-string-match-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "23d5c5e59f1e0ed264e0b8036d2b54300daa8391e04b629ea73a41b5ca1ba52d"
+    }
+  }
 }

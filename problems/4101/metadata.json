@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Find All Numbers Disappeared in an Array III",
   "difficulty": "Medium",
@@ -19,5 +33,133 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "7c4f26663bb64c0fb2ca74cefe3b9d36fca6f09fedd505becf7fff41aadb65e4"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "08c8cf26b02e2de019d6485031795edbc7aee08b7d12f9fd71812cd98a888a35"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "19fa9ce5ded9977f0f2b939e38d423ae717030c178cf465f763e8454bf55ec7c"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "4306c1aab3365e03edc20d8a4f391c50660097ddbfcb9844a73ef5025da00d0f"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "7ba56b3572895105c8189e9851871d8484422dc8a0f4be3f3c07b382da086f11"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "62ba43700481033607344e4a293f962083ee1949164aa49215d3a6add27d555e"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "4c4c75e53512637364a7cecfc705d88b69bdc437126fa2637398df172d4e8e72"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "97e8c0f48d6a7738662f17cf3f57ed3c0234205df2c53f6190bfc903de4eae7d"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "d5127ff12199f410a106be7508ad5156ff078278a8b7b3c058d806cccb1b17c5"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "8e1df7e607c4aa745b5312f0b0446e400fba29d4a17a6eb6bfcef69b059aedf0"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "21ea1caf8182f6a951200a5b192e1211fc5cb42b000686c5e62bd6687b65cd48"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "f18146c74f0fd4955a679ad59e76af37d49f3c49f7845ab22695f74abb30d06c"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "f01fcbe2b7626bc26596205b5b91f6cbcbfd9dccd9f540fde23dd38263ab9f16"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4101.Find%20All%20Numbers%20Disappeared%20in%20an%20Array%20III/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "5b7c44ddcea4c0c7e1121ec76dc2db585d3a5b53e60b76b8e81f76fde8f0014e"
+    }
+  }
 }

@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Minimum Range After Sum Operations",
   "difficulty": "Medium",
@@ -19,5 +33,133 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "2982b733c381d3a9295e97632ee8bb05bccd32214396532ea355d23e7c974214"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "5181a81b55b79cd1e546742724301c9c2fba0488dde89418bfc2b4d4b9a949eb"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "cbdc65e9e26906b6f67c6fade2ce6d7bfa86710602803176b54b30c7a9309c97"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "acfaef5131a7e2cdae66b1e1789d6f95f48548b8b68698b6b7fb2cbe3dc27dc1"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "d827c6dc8290cb06bccf5790df3b3e0827f8b4ae4e10b292f2039635450dd451"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "632b8bd204832aeadfb5fd15196cfa9e2c559134995959f79405ec51551cdd90"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "49fddb9563f2649c1823e3cc96ce3e67d6af93d3979e5b490d19f73e1d8e9075"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "f5b632f87ce4b45fbfe4b1687962d54db2decc7b45187a8be8d634e636d700d0"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "9605d56ec7fea40978e74258b9a9fb55a7917e00ff1a19724f71c5cebaf414cd"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "1a146d7c39ad957b84b71feca9386560fc174187541bec6da5bb4bc2323ac7f1"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "94a81356ed425ccb7e682b2e6c4811f271ddd27e0230e2dfd861a9ed745c692e"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "d315900200c207b803a7a2dafeb3b4bd2ca394cd8698948ec9709be206e07f71"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "9fe673567d83f0d18477e6ad249a3e904b6c394d08955042377f75b7c1f0ce25"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4117.Minimum%20Range%20After%20Sum%20Operations/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "b32f7780e91b532895126323232a63280b782728058d2c01aceec436e0ded0f9"
+    }
+  }
 }

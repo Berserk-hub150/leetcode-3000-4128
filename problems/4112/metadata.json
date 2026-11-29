@@ -5,7 +5,21 @@
     "java": "imported-unverified",
     "cpp": "imported-unverified",
     "go": "imported-unverified",
-    "typescript": "imported-unverified"
+    "typescript": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "title": "Maximize Score After Zeroing Subtrees",
   "difficulty": "Medium",
@@ -19,5 +33,133 @@
     "source": "doocs_extension",
     "commit": "776cc2e543ada8140b27977f863a6328af2207c6"
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "a65ff2bc743f37ab13f527c83170dfaabbf03a49907c8a8b3ab04fbd2f552bca"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "be60b1bc839175ffbdbab217b1ce0b63479fb75835212103534eef90d12916c7"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "ccc2e926fc469dadeb3cf160e896a8d4924976461c0a8379c27a21b86b7a7eaf"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "23ce9cc3381194d2e0749f2aa72bd3d09feb72d60039a306b3db5adc305679ad"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "34a24517161fd2a979fe9b45c4bd3d84888355c4a1c052b0d65a2fc9787bc8e8"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "afa5e90fcec85909fecdb2bcbb03f1499013f4bc05eaa5be94c854269e9b2d74"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "3d635dbd29347c4fdf0a06db9e8fac48df34a0755b6f5799e902a9449b8a54d3"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "fea90cab0a178715188e746337918e20286c6d5395ccd7532cd5f512cec0071d"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "c77cdd5ea987653abc2edd51cb9ba28f8a20ee9a7d8ba3545cfdc3b18ec5b0d7"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "a5ba6e40e1ed951293bde0482ee7f01923c5da8e80b0fb6f1117f20143076722"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "1714959495cc5d4be6122bc0fad322aa94fed5127481510231928fdfa965f4f2"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "fbaca47dea4fb3c2f4ac104bd16135b1a032d3e0a47feb30fcfc3a88c4999225"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "8b156204502abbf641bf58dfe272294a7f6ab623e6d3fb79b7a77687cc9d9d99"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/doocs/leetcode/blob/776cc2e543ada8140b27977f863a6328af2207c6/solution/4100-4199/4112.Maximize%20Score%20After%20Zeroing%20Subtrees/README_EN.md",
+      "source_repository": "doocs/leetcode",
+      "source_commit": "776cc2e543ada8140b27977f863a6328af2207c6",
+      "license": "CC-BY-SA-4.0",
+      "judge_accepted": false,
+      "package_sha256": "ff00055cd3c6d10f61715f7f0aec2d35a9c4fa56fb6bff18bf195e23ec112562"
+    }
+  }
 }

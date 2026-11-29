@@ -6,7 +6,24 @@
   "slug": "count-valid-substrings-ii",
   "languages": {
     "cpp": "imported-unverified",
-    "python": "imported-unverified"
+    "python": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "java": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "secondary_upstream": {
     "repository": "kamyu104/LeetCode-Solutions",
@@ -19,5 +36,160 @@
       "python": "Python/count-valid-substrings-ii.py"
     }
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "eb7d336277d928250a577d4fcf132848da1ed98af2f5b2300f6d6caf3c41fa8c"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "a7b3ca66ede4bfafd60d02b8931583eb849771c0a56cecb62555f76447f20ec7"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f6b56403b35d954990f792fd16695aeff27143dc08e7cb4c0e1858d088825fd5"
+    },
+    "java": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "150dc49849206cf8f04aac3077af57b39fce7946c3be1072fc3f7bc57e45b4f1"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ec83ca271c78fa8ea707f5641f68322f90196090f55d667f51adbdad4ea9c106"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "0eee84265b138082f672366f64dc2e5f1f26652a50ad7e57fab39c7e7e518d0e"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "2aea91a3ab6e36c062de0ecf9bcfe46696a47b86c5b3f040863255a8bf199c94"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "994818318c55393e854a1cef4561fa9487d6018db6040f08ab1c831e993ed419"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "98e5c8920580fc5ecf51e903e0fa000fc6366f445be51611c057b3e776d46b36"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8c58de564bd4862163fec241d2110ccbd39ac74b47afc6e54d083700419ba92f"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f48b1bcc5b99f4c43011f912452d11db9ebe4b22de5faea5948328fa1397ab0a"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "d0c9da7500f4546506708d3949dc3d8e6512015e0f96fb75ad5c1ada1013e724"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "c42d853ed1c70ed8dc6eed59040097295d08d674503ad371d53c786849aec675"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f00f03e02d210d02afe5e2cbd36cf5f990860b0a65796bb6a203a01a11184794"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "4e506f5b8af9eccac18258491bec763c6a7dfec8bbcf863e2ca64036ac74d10f"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "4def8937a321497b1c0fdb7448975a59ff89945a2d24c7e1e47c966b6ca82724"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/count-valid-substrings-ii.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "9d0bfc91e7a0b6711eec281e2449ff89b16490c86ee4279f80f596ee044b631f"
+    }
+  }
 }

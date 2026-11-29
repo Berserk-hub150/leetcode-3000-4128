@@ -6,7 +6,24 @@
   "slug": "minimum-cost-to-make-red-nodes-connected",
   "languages": {
     "cpp": "imported-unverified",
-    "python": "imported-unverified"
+    "python": "imported-unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "java": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "secondary_upstream": {
     "repository": "kamyu104/LeetCode-Solutions",
@@ -19,5 +36,160 @@
       "python": "Python/minimum-cost-to-make-red-nodes-connected.py"
     }
   },
-  "status": "unverified"
+  "status": "unverified",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "dea2c65de1955ee45929b6327a7d22d52e0ff1ff785a00a3f7a6929b512b00a0"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ee710ff9f08b0f797bcf093d93c5dd5dd02092804bd11052b53e2152f2fbb630"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "1b112f06d085a551de7ea50440b34160f78a1847decfd17102da0a2e1b9b5b0c"
+    },
+    "java": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "eb5000c713a675b862ae09d7f1e852bff1b47289a50fcfd31d7e2403290155e2"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "32e4b8091e87dc5181e1aaeb55b39bc599e1a6ad52ba654885a2a2ebe1c4fe28"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "047a24ffc8f66cadae7bd2cb6015461a92d09359f5c7c973ae2e3cafee13ffba"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3caf0fd1a980712ec69a978b6bd406886801f458e22985a2f42ef43391502e8b"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "610bd66d05fedd83ce5c3a944b8c83d6a6b88985f652d9493543cd2bb36996a4"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "b7f0288fd52f9c045e181456624b779f4268bd3ff597393281cf0da005a80262"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "71730d60e2b12a4efb6e77a2edc4cc1e78017dcfe50d87949c6684ede52eff8a"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "8aa1ce166324491a0e6094d25627fbe7104eb80e03a81be08f886cf2cf7b3976"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "5bf69397f5214b729d8ce7fc5c8da8211d226feaf2b2a74b4286c0628d0e5f2d"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "82528bb72b310b275c3ccc6029c81031d2727dd1dd2aab8495e52f58ff80981b"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "394e5721790b0b24b7249ba57abc22eec8f6b006a7eef3e1741760764d701e8a"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "5392d18eb2b85f1a2641e482ef10e28d4118736c36e615920e151014b3896296"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "33a8029a3448c694153c4e715727fa954a108002471762a88f3ab6adc7f52748"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/kamyu104/LeetCode-Solutions/blob/ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913/Python/minimum-cost-to-make-red-nodes-connected.py",
+      "source_repository": "kamyu104/LeetCode-Solutions",
+      "source_commit": "ca2c8e64fbd7cd24bc99ad7382258dcbec9b7913",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "24ac921a870071f77901d2e40418fe71485c745f5e069aa26dead6554c2305d6"
+    }
+  }
 }

@@ -7,8 +7,170 @@
   "languages": {
     "python": "unverified",
     "cpp": "unverified",
-    "java": "unverified"
+    "java": "unverified",
+    "python2": "unverified",
+    "javascript": "unverified",
+    "c": "unverified",
+    "csharp": "unverified",
+    "typescript": "unverified",
+    "go": "unverified",
+    "rust": "unverified",
+    "kotlin": "unverified",
+    "swift": "unverified",
+    "ruby": "unverified",
+    "php": "unverified",
+    "scala": "unverified",
+    "dart": "unverified",
+    "racket": "unverified",
+    "erlang": "unverified",
+    "elixir": "unverified"
   },
   "status": "unverified",
-  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references."
+  "implementation_note": "Original implementation; not authenticated as Accepted on LeetCode. Contest interface reconstructed from public contest references.",
+  "manual_implementations": {
+    "python2": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "91841074f07eb25367b9eb4554053e987c16788476d1a257714e2d64b5385a81"
+    },
+    "javascript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "9d4618b389a9ee6bc0912750de0f301f5f8966ed4f4382b9cbe7a1089bfa2ee6"
+    },
+    "c": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "b94ed4c65cd1b9af64dd823515954861442e9086d4b6c852d6a98e286dc7ef26"
+    },
+    "csharp": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ab46ffbf4067eaf8c11f28c06f3803d5c70ee4f054363a8fa7d9f4dd0fbe8e73"
+    },
+    "typescript": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "60ba5fec545b7823bcae7db7ecf1361e30e6eb844a7d05cd1919891a1a00c250"
+    },
+    "go": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "35e35b637032c261dccad1da2e2982231f68d3e6b0d99c0e4814df8371608d8a"
+    },
+    "rust": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "3b34ad70adb0357e9fa449405a64a6ab9218fe6652a734118634ead7ed6f4990"
+    },
+    "kotlin": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "579a9f417e9287f13dde62311c2507cb8c0cdcdf624104bd10a63c18de5ee49c"
+    },
+    "swift": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "17b16fece2738898d4a739ca7fc72c38be2c3e81ad98a0bc0630946387e648cf"
+    },
+    "ruby": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ef1f8eea108c3e60c3a059532245a7e3924e7e221548641c8f83bdf5a873962b"
+    },
+    "php": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "f4c75d4398ffb626270a8a3056986a12a3c479573015b58daa6b28dd9c65d2a1"
+    },
+    "scala": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "e934b65aca7c9e53cb66ff19fd00a5658157194fd36dcd8b4ef562a02195f3e3"
+    },
+    "dart": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "da6a075e3b0410f56e2d8fc732f65ce5c3ffea34291ede29d3fa4d28fca82051"
+    },
+    "racket": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "6b21c6c034553ce7ff92f2dfa4c9ea74e0a4b22542270daa8530325eddbbc705"
+    },
+    "erlang": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "29d4fb6912812a6977431e50096fc10231c471814d81d868d7f1cca23b8cb1f9"
+    },
+    "elixir": {
+      "kind": "native algorithm adaptation",
+      "algorithm_reference": "https://github.com/Berserk-hub150/leetcode-3000-4128/blob/c1d6828a0a74c9079708366342ffeb184079a455/problems/4126/python.py",
+      "source_repository": "Berserk-hub150/leetcode-3000-4128",
+      "source_commit": "c1d6828a0a74c9079708366342ffeb184079a455",
+      "license": "MIT",
+      "judge_accepted": false,
+      "package_sha256": "ca6adf60cdea369feb2bb22fa5f30e557525758d68e818c192a584b51406f4f0"
+    }
+  }
 }

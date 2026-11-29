@@ -1,10 +1,16 @@
-# LeetCode 3000–4128
+# LeetCode 3000?4128
 
-A multi-language archive targeting **1,129 problem IDs**, with **1,128 covered** and **5,335 canonical solution files**. All 1,054 covered algorithm problems have C++ implementations; 1028 also have Java. The 74 SQL/database tasks retain their SQL/Pandas implementations.
+A multi-language archive covering **1,129 problem IDs**, with **5,783 canonical solution files**.
 
-The 4001–4128 extension adds 127 problems and 536 solution files. Problem **4124** is still pending; 26 new Java variants remain to be added. No placeholder solutions are counted.
+- **100% problem coverage** across IDs 3000?4128.
+- **570 implementations in 19 programming languages** across all 30 problems from 4099 to 4128.
+- **1,055 C++ solutions**.
+- **1,036 Java solutions**.
+- **74 SQL/database problems**.
 
-The 4000–4128 range targets all 19 editor languages (including legacy Python separately). Native implementations have been added for 10 problems (4000, 4001, 4006, 4030, 4034, 4038, 4061, 4088, 4092, 4120); these additions are not judge-verified. See [language coverage](LANGUAGE_COVERAGE.md) for missing variants.
+All 30 problems from 4099 to 4128 include C++, Java, Python3, Python, JavaScript, TypeScript, C#, C, Go, Kotlin, Swift, Rust, Ruby, PHP, Dart, Scala, Elixir, Erlang and Racket.
+
+See [language coverage](LANGUAGE_COVERAGE.md) for the complete inventory. File coverage does not imply official LeetCode judge acceptance.
 
 [Browse all solutions](INDEX.md) · [Exact coverage](COVERAGE.md) ·
 [Verification evidence](VERIFICATION.md) · [Contributing](CONTRIBUTING.md)

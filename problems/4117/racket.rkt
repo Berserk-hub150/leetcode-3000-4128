@@ -1,0 +1,11 @@
+(define/contract (min-range a b c)
+    (-> exact-integer? exact-integer? exact-integer? exact-integer?)
+    (define lo 0)
+    (define hi 0)
+    (define mid 0)
+    (let/ec ret
+        (set! lo (min a (min b c)))
+        (set! hi (max a (max b c)))
+        (set! mid (- (- (+ (+ a b) c) lo) hi))
+        (ret (min (- hi lo) mid))
+    ))

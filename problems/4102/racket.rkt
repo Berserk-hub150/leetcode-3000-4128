@@ -1,0 +1,25 @@
+(define/contract (count-valid-substrings sInput)
+    (-> string? exact-integer?)
+    (define s (list->vector (map char->integer (string->list sInput))))
+    (define ans 0)
+    (define last 0)
+    (define i 0)
+    (let/ec ret
+        (set! ans 0)
+        (set! last (- 1))
+        (set! i 0)
+        (let/ec break1
+            (let loop1 ()
+                (when (< i (vector-length s))
+                    (if (and (>= i 2) (= (vector-ref s (- i 2)) 97) (= (vector-ref s (- i 1)) 98) (= (vector-ref s i) 99))
+                        (begin
+                            (set! last (- i 2))
+                        )
+                        (begin
+                            (void)
+                        ))
+                    (set! ans (- (+ ans i) last))
+                    (set! i (+ i 1))
+                    (loop1))))
+        (ret ans)
+    ))

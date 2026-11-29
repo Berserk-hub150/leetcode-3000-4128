@@ -1,0 +1,36 @@
+(define/contract (assign-umbrella rainInput)
+    (-> (listof exact-integer?) (listof string?))
+    (define rain (list->vector rainInput))
+    (define n 0)
+    (define a 0)
+    (define b 0)
+    (define i 0)
+    (define out #())
+    (let/ec ret
+        (set! n (vector-length rain))
+        (set! out (make-vector n 0))
+        (set! a 0)
+        (set! b 0)
+        (set! i 0)
+        (let/ec break1
+            (let loop1 ()
+                (when (< i n)
+                    (if (= (vector-ref rain i) 0)
+                        (begin
+                            (vector-set! out i 0)
+                        )
+                        (begin
+                            (if (and (<= a b) (< (+ i 1) n) (= (vector-ref rain (+ i 1)) 1))
+                                (begin
+                                    (vector-set! out i 1)
+                                    (set! a (+ a 1))
+                                )
+                                (begin
+                                    (vector-set! out i 2)
+                                    (set! b (+ b 1))
+                                ))
+                        ))
+                    (set! i (+ i 1))
+                    (loop1))))
+        (ret (for/list ([iResult (in-range n)]) (vector-ref #("None" "Alice" "Bob") (vector-ref out iResult))))
+    ))

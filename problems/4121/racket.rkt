@@ -1,0 +1,35 @@
+(define/contract (min-cost numsInput)
+    (-> (listof exact-integer?) exact-integer?)
+    (define nums (list->vector numsInput))
+    (define n 0)
+    (define ans 0)
+    (define l 0)
+    (define r 0)
+    (define x 0)
+    (let/ec ret
+        (set! n (vector-length nums))
+        (set! ans 9000000000000000)
+        (set! l 0)
+        (set! r 0)
+        (let/ec break1
+            (let loop1 ()
+                (when (< r n)
+                    (set! x (vector-ref nums r))
+                    (if (or (= r (- n 1)) (not (= x (vector-ref nums (+ r 1)))))
+                        (begin
+                            (if (and (> r 0) (< l (- n 1)))
+                                (begin
+                                    (set! ans (min ans (* (- (- (+ l n) r) 1) x)))
+                                )
+                                (begin
+                                    (void)
+                                ))
+                            (set! l (+ r 1))
+                        )
+                        (begin
+                            (void)
+                        ))
+                    (set! r (+ r 1))
+                    (loop1))))
+        (ret ans)
+    ))
